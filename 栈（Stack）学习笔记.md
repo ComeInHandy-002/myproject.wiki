@@ -129,7 +129,7 @@ void init_stack(LinkStack &S) {
 }
 ```
 
-##### ✔ Push（头插法）
+#### ✔ Push（头插法）
 ```c
 bool push(LinkStack &S, ElemType x) {
     LinkNode *p = (LinkNode *)malloc(sizeof(LinkNode));
